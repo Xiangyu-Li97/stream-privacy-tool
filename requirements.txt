@@ -1,0 +1,18 @@
+# 直播自动打码工具依赖
+
+# 核心依赖
+opencv-python>=4.8.0
+numpy>=1.24.0
+mss>=9.0.0
+Pillow>=10.0.0
+
+# OCR功能（可选）
+pytesseract>=0.3.10
+
+# 注意：
+# 1. OCR功能需要额外安装 tesseract-ocr 系统包
+#    Ubuntu/Debian: sudo apt-get install tesseract-ocr tesseract-ocr-chi-sim
+#    macOS: brew install tesseract tesseract-lang
+#    Windows: 下载安装包 https://github.com/UB-Mannheim/tesseract/wiki
+#
+# 2. 如果不需要OCR自动检测功能，可以只安装核心依赖
